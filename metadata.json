@@ -1,0 +1,8 @@
+{
+  "name": "ApplyOS Hiring Signal Heatmap",
+  "description": "Generate LinkedIn-ready hiring signal heatmaps, ghost-job risk benchmarks, AI signal audits, deep market research, and editable SVG infographics for ApplyOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
